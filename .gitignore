@@ -1,0 +1,83 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local databases
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+*.sqlite
+*.sqlite3
+instance/
+
+# Logs
+*.log
+logs/
+
+# User uploads & recordings
+uploads/
+audio_uploads/
+user_uploads/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Browser automation & temporary outputs
+node_modules/
+playwright-report/
+test-results/
+screenshots/
+temp/
+tmp/
+
+# AI / agent local directories
+.agents/
+.agent/
+.gemini/
+.antigravity/
+
+# Generated ML model artifacts — allow ONLY the two verified active voice artifacts
+backend/app/ml/voice/artifacts/*
+!backend/app/ml/voice/artifacts/.gitkeep
+!backend/app/ml/voice/artifacts/voice_intent_model.joblib
+!backend/app/ml/voice/artifacts/voice_intent_metadata.json
+backend/app/ml/behavioral_monitoring/artifacts/*
+!backend/app/ml/behavioral_monitoring/artifacts/.gitkeep
+
+# Generated experiment outputs (keep reproducible scripts only)
+experiments/behavioral/*.csv
+experiments/behavioral/*.json
+experiments/behavioral_monitoring/*.csv
+experiments/behavioral_monitoring/*.json
+experiments/behavioral_monitoring/*.md
+experiments/behavioral_monitoring/validation/*.csv
+experiments/behavioral_monitoring/validation/*.json
+experiments/behavioral_monitoring/validation/*.md
+experiments/behavioral_monitoring/validation/ui_screenshots/
+experiments/voice/figures/
+experiments/voice/reports/

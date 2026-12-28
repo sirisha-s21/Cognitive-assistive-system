@@ -1,0 +1,319 @@
+sample_id,text,intent,source,group_id
+S0282,Do I need to speak with my physician today?,APPOINTMENT,synthetic_manual_development_data,app_g14
+S0283,Any doctor reminder on my list?,APPOINTMENT,synthetic_manual_development_data,app_g14
+S0271,Appointment schedule please,APPOINTMENT,synthetic_manual_development_data,app_g10
+S0272,Next doctor appointment,APPOINTMENT,synthetic_manual_development_data,app_g10
+S0273,Checkup timing,APPOINTMENT,synthetic_manual_development_data,app_g10
+S0268,wen is my apointmnt,APPOINTMENT,synthetic_manual_development_data,app_g09
+S0269,docter visit today?,APPOINTMENT,synthetic_manual_development_data,app_g09
+S0270,chek clinic tym,APPOINTMENT,synthetic_manual_development_data,app_g09
+S0247,What is my next appointment?,APPOINTMENT,synthetic_manual_development_data,app_g02
+S0248,When is my next appointment?,APPOINTMENT,synthetic_manual_development_data,app_g02
+S0249,Check my upcoming appointments,APPOINTMENT,synthetic_manual_development_data,app_g02
+S0250,Do I have any clinic visits today?,APPOINTMENT,synthetic_manual_development_data,app_g03
+S0251,When should I go to the clinic?,APPOINTMENT,synthetic_manual_development_data,app_g03
+S0252,Is there a hospital visit scheduled?,APPOINTMENT,synthetic_manual_development_data,app_g03
+S0280,Are any medical appointments scheduled?,APPOINTMENT,synthetic_manual_development_data,app_g13
+S0281,Remind me about my clinic appointment,APPOINTMENT,synthetic_manual_development_data,app_g13
+S0288,Tell me my doctor schedule,APPOINTMENT,synthetic_manual_development_data,app_g17
+S0289,Any upcoming clinic visit?,APPOINTMENT,synthetic_manual_development_data,app_g17
+S0256,When is my telehealth consultation?,APPOINTMENT,synthetic_manual_development_data,app_g05
+S0257,What time is my video call with the doctor?,APPOINTMENT,synthetic_manual_development_data,app_g05
+S0258,Any physician visit coming up?,APPOINTMENT,synthetic_manual_development_data,app_g05
+S0277,When is my next consultation?,APPOINTMENT,synthetic_manual_development_data,app_g12
+S0278,Tell me when the doctor appointment starts,APPOINTMENT,synthetic_manual_development_data,app_g12
+S0279,What time is my health visit?,APPOINTMENT,synthetic_manual_development_data,app_g12
+S0244,When do I see the doctor?,APPOINTMENT,synthetic_manual_development_data,app_g01
+S0245,What time is my doctor visit?,APPOINTMENT,synthetic_manual_development_data,app_g01
+S0246,Is there a doctor appointment today?,APPOINTMENT,synthetic_manual_development_data,app_g01
+S0253,Tell me about my checkup,APPOINTMENT,synthetic_manual_development_data,app_g04
+S0254,When is my medical checkup?,APPOINTMENT,synthetic_manual_development_data,app_g04
+S0255,Do I have a routine consultation today?,APPOINTMENT,synthetic_manual_development_data,app_g04
+S0341,This is an emergency,EMERGENCY,synthetic_manual_development_data,emg_g03
+S0342,Emergency please help right now,EMERGENCY,synthetic_manual_development_data,emg_g03
+S0343,It is an urgent emergency,EMERGENCY,synthetic_manual_development_data,emg_g03
+S0347,I am not safe and need immediate help,EMERGENCY,synthetic_manual_development_data,emg_g05
+S0348,I am not safe here,EMERGENCY,synthetic_manual_development_data,emg_g05
+S0349,I do not feel safe right now,EMERGENCY,synthetic_manual_development_data,emg_g05
+S0378,"I am lost and scared, call emergency",EMERGENCY,synthetic_manual_development_data,emg_g16
+S0379,Send urgent assistance immediately,EMERGENCY,synthetic_manual_development_data,emg_g16
+S0365,I am bleeding badly,EMERGENCY,synthetic_manual_development_data,emg_g11
+S0366,I think I am having a heart attack,EMERGENCY,synthetic_manual_development_data,emg_g11
+S0367,I might be having a stroke,EMERGENCY,synthetic_manual_development_data,emg_g11
+S0353,Call an ambulance right now,EMERGENCY,synthetic_manual_development_data,emg_g07
+S0354,Get an ambulance immediately,EMERGENCY,synthetic_manual_development_data,emg_g07
+S0355,I need paramedics now,EMERGENCY,synthetic_manual_development_data,emg_g07
+S0368,emrgency help,EMERGENCY,synthetic_manual_development_data,emg_g12
+S0369,cal 911 now,EMERGENCY,synthetic_manual_development_data,emg_g12
+S0370,urgnt sos alert,EMERGENCY,synthetic_manual_development_data,emg_g12
+S0344,Please trigger my emergency alert,EMERGENCY,synthetic_manual_development_data,emg_g04
+S0345,Trigger SOS alert,EMERGENCY,synthetic_manual_development_data,emg_g04
+S0346,Send an SOS alert now,EMERGENCY,synthetic_manual_development_data,emg_g04
+S0376,There is a medical emergency at home,EMERGENCY,synthetic_manual_development_data,emg_g15
+S0377,Call emergency police or ambulance,EMERGENCY,synthetic_manual_development_data,emg_g15
+S0335,I am in danger,EMERGENCY,synthetic_manual_development_data,emg_g01
+S0336,I feel in serious danger,EMERGENCY,synthetic_manual_development_data,emg_g01
+S0337,I am in immediate danger right now,EMERGENCY,synthetic_manual_development_data,emg_g01
+S0362,SOS emergency,EMERGENCY,synthetic_manual_development_data,emg_g10
+S0363,Alert my emergency contact right away,EMERGENCY,synthetic_manual_development_data,emg_g10
+S0364,Notify my emergency contacts now,EMERGENCY,synthetic_manual_development_data,emg_g10
+S0359,I need urgent help right now,EMERGENCY,synthetic_manual_development_data,emg_g09
+S0360,Help me immediately please,EMERGENCY,synthetic_manual_development_data,emg_g09
+S0361,I need urgent medical assistance,EMERGENCY,synthetic_manual_development_data,emg_g09
+S0356,I have severe chest pain,EMERGENCY,synthetic_manual_development_data,emg_g08
+S0357,I am having trouble breathing,EMERGENCY,synthetic_manual_development_data,emg_g08
+S0358,"It is hard to breathe, call help",EMERGENCY,synthetic_manual_development_data,emg_g08
+S0142,Tell me how I know Claire,FAMILY,synthetic_manual_development_data,fam_g15
+S0143,What is my relation to Vikram?,FAMILY,synthetic_manual_development_data,fam_g15
+S0144,Who is this person Daniel?,FAMILY,synthetic_manual_development_data,fam_g15
+S0128,When does my family call me?,FAMILY,synthetic_manual_development_data,fam_g10
+S0129,Who calls on Sunday morning?,FAMILY,synthetic_manual_development_data,fam_g10
+S0130,Tell me about the people close to me,FAMILY,synthetic_manual_development_data,fam_g10
+S0119,Who is David?,FAMILY,synthetic_manual_development_data,fam_g07
+S0120,Who is Sarah?,FAMILY,synthetic_manual_development_data,fam_g07
+S0121,Do I know someone named Thomas?,FAMILY,synthetic_manual_development_data,fam_g07
+S0148,Who is saved in my memory gallery?,FAMILY,synthetic_manual_development_data,fam_g17
+S0149,Tell me about someone from my family photos,FAMILY,synthetic_manual_development_data,fam_g17
+S0104,Who is my son?,FAMILY,synthetic_manual_development_data,fam_g02
+S0105,Tell me about my son,FAMILY,synthetic_manual_development_data,fam_g02
+S0106,Remind me of my son's name,FAMILY,synthetic_manual_development_data,fam_g02
+S0116,Who is Elena?,FAMILY,synthetic_manual_development_data,fam_g06
+S0117,Who is Marcus again?,FAMILY,synthetic_manual_development_data,fam_g06
+S0118,Who is Maya?,FAMILY,synthetic_manual_development_data,fam_g06
+S0137,Tell me about my grandson,FAMILY,synthetic_manual_development_data,fam_g13
+S0138,Who is my granddaughter?,FAMILY,synthetic_manual_development_data,fam_g13
+S0139,Do I have any grandchildren listed?,FAMILY,synthetic_manual_development_data,fam_g13
+S0110,Who is in my family?,FAMILY,synthetic_manual_development_data,fam_g04
+S0111,Show me my familiar people,FAMILY,synthetic_manual_development_data,fam_g04
+S0112,Read out my loved ones list,FAMILY,synthetic_manual_development_data,fam_g04
+S0107,Who are my family members?,FAMILY,synthetic_manual_development_data,fam_g03
+S0108,Tell me about my family,FAMILY,synthetic_manual_development_data,fam_g03
+S0109,List my loved ones,FAMILY,synthetic_manual_development_data,fam_g03
+S0125,Who is my wife?,FAMILY,synthetic_manual_development_data,fam_g09
+S0126,Who is my husband?,FAMILY,synthetic_manual_development_data,fam_g09
+S0127,Remind me about my spouse,FAMILY,synthetic_manual_development_data,fam_g09
+S0131,I forgot my children's names,FAMILY,synthetic_manual_development_data,fam_g11
+S0132,Can you remind me of my relatives?,FAMILY,synthetic_manual_development_data,fam_g11
+S0133,I do not remember my family names,FAMILY,synthetic_manual_development_data,fam_g11
+S0418,"I am safe now, thanks",HELP,synthetic_manual_development_data,hlp_g14
+S0419,"False alarm, it is not an emergency",HELP,synthetic_manual_development_data,hlp_g14
+S0420,"No emergency, I was just testing",HELP,synthetic_manual_development_data,hlp_g14
+S0380,What can you do?,HELP,synthetic_manual_development_data,hlp_g01
+S0381,What can you help me with?,HELP,synthetic_manual_development_data,hlp_g01
+S0382,Tell me what you are able to do,HELP,synthetic_manual_development_data,hlp_g01
+S0413,Please tell me what topics you support,HELP,synthetic_manual_development_data,hlp_g12
+S0414,What kinds of things do you know?,HELP,synthetic_manual_development_data,hlp_g12
+S0423,Help me learn what to ask,HELP,synthetic_manual_development_data,hlp_g16
+S0424,Can you guide me through the app features?,HELP,synthetic_manual_development_data,hlp_g16
+S0395,Show me my options,HELP,synthetic_manual_development_data,hlp_g06
+S0396,What features does this dashboard have?,HELP,synthetic_manual_development_data,hlp_g06
+S0397,Explain your features please,HELP,synthetic_manual_development_data,hlp_g06
+S0407,"I am new here, guide me",HELP,synthetic_manual_development_data,hlp_g10
+S0408,How does the voice assistant work?,HELP,synthetic_manual_development_data,hlp_g10
+S0409,Explain how to check my schedule here,HELP,synthetic_manual_development_data,hlp_g10
+S0392,Tell me how to use this assistant,HELP,synthetic_manual_development_data,hlp_g05
+S0393,Give me instructions for talking to you,HELP,synthetic_manual_development_data,hlp_g05
+S0394,How do I ask for reminders?,HELP,synthetic_manual_development_data,hlp_g05
+S0404,Assistant guide please,HELP,synthetic_manual_development_data,hlp_g09
+S0405,Show help menu,HELP,synthetic_manual_development_data,hlp_g09
+S0406,Open usage instructions,HELP,synthetic_manual_development_data,hlp_g09
+S0383,Can you help me understand this?,HELP,synthetic_manual_development_data,hlp_g02
+S0384,Help me understand how this works,HELP,synthetic_manual_development_data,hlp_g02
+S0385,Can you explain how this assistant works?,HELP,synthetic_manual_development_data,hlp_g02
+S0398,"I am safe, but I need help using this application",HELP,synthetic_manual_development_data,hlp_g07
+S0399,"I do not need emergency help, just explain the menu",HELP,synthetic_manual_development_data,hlp_g07
+S0400,"I am fine, I just want instructions",HELP,synthetic_manual_development_data,hlp_g07
+S0421,Please teach me how to use the buttons,HELP,synthetic_manual_development_data,hlp_g15
+S0422,Give me a quick overview of the assistant,HELP,synthetic_manual_development_data,hlp_g15
+S0389,What commands are available?,HELP,synthetic_manual_development_data,hlp_g04
+S0390,List the available options,HELP,synthetic_manual_development_data,hlp_g04
+S0391,What questions can I ask you?,HELP,synthetic_manual_development_data,hlp_g04
+S0056,What is my home address?,LOCATION,synthetic_manual_development_data,loc_g02
+S0057,Tell me my address,LOCATION,synthetic_manual_development_data,loc_g02
+S0058,Could you read my address out loud?,LOCATION,synthetic_manual_development_data,loc_g02
+S0077,Am I staying in my apartment?,LOCATION,synthetic_manual_development_data,loc_g09
+S0078,Am I in a familiar place?,LOCATION,synthetic_manual_development_data,loc_g09
+S0079,Is this where I live?,LOCATION,synthetic_manual_development_data,loc_g09
+S0086,What city do I live in?,LOCATION,synthetic_manual_development_data,loc_g12
+S0087,Where is my house located?,LOCATION,synthetic_manual_development_data,loc_g12
+S0088,Can you tell me my residential location?,LOCATION,synthetic_manual_development_data,loc_g12
+S0059,Am I at home right now?,LOCATION,synthetic_manual_development_data,loc_g03
+S0060,Am I at my own house?,LOCATION,synthetic_manual_development_data,loc_g03
+S0061,Is this my home?,LOCATION,synthetic_manual_development_data,loc_g03
+S0068,I forgot my home address,LOCATION,synthetic_manual_development_data,loc_g06
+S0069,I cannot remember my house address,LOCATION,synthetic_manual_development_data,loc_g06
+S0070,Remind me of my address please,LOCATION,synthetic_manual_development_data,loc_g06
+S0083,Please remind me what my house number is,LOCATION,synthetic_manual_development_data,loc_g11
+S0084,What flat number do I live in?,LOCATION,synthetic_manual_development_data,loc_g11
+S0085,Read back my saved home address,LOCATION,synthetic_manual_development_data,loc_g11
+S0098,Do I live here?,LOCATION,synthetic_manual_development_data,loc_g17
+S0099,Remind me which place this is,LOCATION,synthetic_manual_development_data,loc_g17
+S0100,What is written as my home address?,LOCATION,synthetic_manual_development_data,loc_g17
+S0065,What is my current location?,LOCATION,synthetic_manual_development_data,loc_g05
+S0066,Tell me my location,LOCATION,synthetic_manual_development_data,loc_g05
+S0067,Which place am I at?,LOCATION,synthetic_manual_development_data,loc_g05
+S0071,Which street do I live on?,LOCATION,synthetic_manual_development_data,loc_g07
+S0072,What is my street name?,LOCATION,synthetic_manual_development_data,loc_g07
+S0073,What apartment do I stay in?,LOCATION,synthetic_manual_development_data,loc_g07
+S0062,Where do I live?,LOCATION,synthetic_manual_development_data,loc_g04
+S0063,What place do I live in?,LOCATION,synthetic_manual_development_data,loc_g04
+S0064,Remind me where I stay,LOCATION,synthetic_manual_development_data,loc_g04
+S0074,What is my residence address?,LOCATION,synthetic_manual_development_data,loc_g08
+S0075,Show me my house details,LOCATION,synthetic_manual_development_data,loc_g08
+S0076,Home address please,LOCATION,synthetic_manual_development_data,loc_g08
+S0200,When is lunch?,MEAL,synthetic_manual_development_data,meal_g02
+S0201,What time should I have lunch?,MEAL,synthetic_manual_development_data,meal_g02
+S0202,Is lunch ready or scheduled?,MEAL,synthetic_manual_development_data,meal_g02
+S0197,When is breakfast?,MEAL,synthetic_manual_development_data,meal_g01
+S0198,Is it time for breakfast?,MEAL,synthetic_manual_development_data,meal_g01
+S0199,What time is my breakfast?,MEAL,synthetic_manual_development_data,meal_g01
+S0240,Remind me when my next meal is,MEAL,synthetic_manual_development_data,meal_g16
+S0241,What time is my lunch break?,MEAL,synthetic_manual_development_data,meal_g16
+S0206,When am I supposed to eat?,MEAL,synthetic_manual_development_data,meal_g04
+S0207,When is my next meal?,MEAL,synthetic_manual_development_data,meal_g04
+S0208,Tell me when I should eat next,MEAL,synthetic_manual_development_data,meal_g04
+S0221,Am I supposed to eat soon?,MEAL,synthetic_manual_development_data,meal_g09
+S0222,"I feel hungry, when is my meal?",MEAL,synthetic_manual_development_data,meal_g09
+S0223,Next food reminder please,MEAL,synthetic_manual_development_data,meal_g09
+S0227,When is my morning meal?,MEAL,synthetic_manual_development_data,meal_g11
+S0228,When is my evening meal?,MEAL,synthetic_manual_development_data,meal_g11
+S0229,Check my nutrition schedule,MEAL,synthetic_manual_development_data,meal_g11
+S0209,What meal do I have scheduled?,MEAL,synthetic_manual_development_data,meal_g05
+S0210,Check my meal reminders,MEAL,synthetic_manual_development_data,meal_g05
+S0211,Do I have a food reminder today?,MEAL,synthetic_manual_development_data,meal_g05
+S0215,Is it meal time right now?,MEAL,synthetic_manual_development_data,meal_g07
+S0216,Has my dining reminder started?,MEAL,synthetic_manual_development_data,meal_g07
+S0217,Meal schedule please,MEAL,synthetic_manual_development_data,meal_g07
+S0242,Any upcoming snack today?,MEAL,synthetic_manual_development_data,meal_g17
+S0243,Is breakfast pending?,MEAL,synthetic_manual_development_data,meal_g17
+S0212,What should I eat today?,MEAL,synthetic_manual_development_data,meal_g06
+S0213,Is there any snack reminder?,MEAL,synthetic_manual_development_data,meal_g06
+S0214,Remind me about my food,MEAL,synthetic_manual_development_data,meal_g06
+S0218,What time is my tiffin?,MEAL,synthetic_manual_development_data,meal_g08
+S0219,When is evening tea and snacks?,MEAL,synthetic_manual_development_data,meal_g08
+S0220,Kindly check my lunch timing,MEAL,synthetic_manual_development_data,meal_g08
+S0153,Is it time for my tablets?,MEDICATION,synthetic_manual_development_data,med_g02
+S0154,Should I take my tablet now?,MEDICATION,synthetic_manual_development_data,med_g02
+S0155,When are my tablets due?,MEDICATION,synthetic_manual_development_data,med_g02
+S0162,What medicine do I need today?,MEDICATION,synthetic_manual_development_data,med_g05
+S0163,Read my medication schedule,MEDICATION,synthetic_manual_development_data,med_g05
+S0164,Show me my prescription reminders,MEDICATION,synthetic_manual_development_data,med_g05
+S0156,Do I have any medication reminders?,MEDICATION,synthetic_manual_development_data,med_g03
+S0157,What medication reminders are scheduled today?,MEDICATION,synthetic_manual_development_data,med_g03
+S0158,Check my medicine reminders,MEDICATION,synthetic_manual_development_data,med_g03
+S0186,Next medication please,MEDICATION,synthetic_manual_development_data,med_g13
+S0187,Medicine details,MEDICATION,synthetic_manual_development_data,med_g13
+S0188,Prescription reminder,MEDICATION,synthetic_manual_development_data,med_g13
+S0189,Should I take my medicine with water now?,MEDICATION,synthetic_manual_development_data,med_g14
+S0190,Remind me about my blue pill,MEDICATION,synthetic_manual_development_data,med_g14
+S0195,Remind me when to swallow my pill,MEDICATION,synthetic_manual_development_data,med_g17
+S0196,Any medication due soon?,MEDICATION,synthetic_manual_development_data,med_g17
+S0171,Is it time to take my syrup?,MEDICATION,synthetic_manual_development_data,med_g08
+S0172,When do I take my vitamins?,MEDICATION,synthetic_manual_development_data,med_g08
+S0173,Any supplement reminder today?,MEDICATION,synthetic_manual_development_data,med_g08
+S0193,Do I take a drug this afternoon?,MEDICATION,synthetic_manual_development_data,med_g16
+S0194,When is my night medicine?,MEDICATION,synthetic_manual_development_data,med_g16
+S0159,Which pill do I need to take?,MEDICATION,synthetic_manual_development_data,med_g04
+S0160,What pills are scheduled for me?,MEDICATION,synthetic_manual_development_data,med_g04
+S0161,Tell me about my next pill,MEDICATION,synthetic_manual_development_data,med_g04
+S0180,What time is my morning tablet?,MEDICATION,synthetic_manual_development_data,med_g11
+S0181,Kindly check my medicine timing,MEDICATION,synthetic_manual_development_data,med_g11
+S0182,Is my medicine after breakfast?,MEDICATION,synthetic_manual_development_data,med_g11
+S0168,Have I got a capsule to take?,MEDICATION,synthetic_manual_development_data,med_g07
+S0169,When is my next dose?,MEDICATION,synthetic_manual_development_data,med_g07
+S0170,Tell me my next dosage time,MEDICATION,synthetic_manual_development_data,med_g07
+S0305,What should I do after lunch?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g06
+S0306,What do I do after this?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g06
+S0307,What is planned for later today?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g06
+S0327,Have I got something to do soon?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g14
+S0328,Remind me of my next chore or activity,NEXT_ACTIVITY,synthetic_manual_development_data,act_g14
+S0320,Any evening walk or task coming up?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g11
+S0321,When is my next activity scheduled?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g11
+S0290,What should I do next?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g01
+S0291,What should I do now?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g01
+S0292,What am I supposed to do now?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g01
+S0293,What is my next activity?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g02
+S0294,What is my next scheduled activity?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g02
+S0295,Tell me my next task,NEXT_ACTIVITY,synthetic_manual_development_data,act_g02
+S0311,My next reminder please,NEXT_ACTIVITY,synthetic_manual_development_data,act_g08
+S0312,What is my upcoming reminder?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g08
+S0313,Check my next pending task,NEXT_ACTIVITY,synthetic_manual_development_data,act_g08
+S0314,Where am I supposed to be today?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g09
+S0315,Is there anything pending for me right now?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g09
+S0316,What is left on my timetable today?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g09
+S0296,What is on my schedule?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g03
+S0297,Read my daily schedule,NEXT_ACTIVITY,synthetic_manual_development_data,act_g03
+S0298,What is coming up on my agenda?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g03
+S0299,What's next for me today?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g04
+S0300,What comes next?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g04
+S0301,What is next on my list?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g04
+S0322,Next task please,NEXT_ACTIVITY,synthetic_manual_development_data,act_g12
+S0323,Schedule for today,NEXT_ACTIVITY,synthetic_manual_development_data,act_g12
+S0324,Daily plan please,NEXT_ACTIVITY,synthetic_manual_development_data,act_g12
+S0325,Tell me my next planned activity,NEXT_ACTIVITY,synthetic_manual_development_data,act_g13
+S0326,What am I doing this afternoon?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g13
+S0040,What month and day is it?,TIME,synthetic_manual_development_data,time_g13
+S0041,Remind me what day today is,TIME,synthetic_manual_development_data,time_g13
+S0042,Which month are we in?,TIME,synthetic_manual_development_data,time_g13
+S0018,What day is today?,TIME,synthetic_manual_development_data,time_g06
+S0019,Tell me today's date,TIME,synthetic_manual_development_data,time_g06
+S0020,What is the date today?,TIME,synthetic_manual_development_data,time_g06
+S0021,Which day of the week is it?,TIME,synthetic_manual_development_data,time_g06
+S0014,Is it morning or afternoon?,TIME,synthetic_manual_development_data,time_g05
+S0015,Is it afternoon already?,TIME,synthetic_manual_development_data,time_g05
+S0016,Is it evening or night now?,TIME,synthetic_manual_development_data,time_g05
+S0017,Is it still morning?,TIME,synthetic_manual_development_data,time_g05
+S0051,What is the clock showing?,TIME,synthetic_manual_development_data,time_g17
+S0052,Can you read me the time?,TIME,synthetic_manual_development_data,time_g17
+S0005,Could you tell me the current time?,TIME,synthetic_manual_development_data,time_g02
+S0006,Please tell me what the current time is,TIME,synthetic_manual_development_data,time_g02
+S0007,Can you let me know the time please?,TIME,synthetic_manual_development_data,time_g02
+S0034,Kindly say the time,TIME,synthetic_manual_development_data,time_g11
+S0035,Can you tell me the time right now kindly?,TIME,synthetic_manual_development_data,time_g11
+S0036,Do you know what o clock it is?,TIME,synthetic_manual_development_data,time_g11
+S0001,What time is it?,TIME,synthetic_manual_development_data,time_g01
+S0002,What time is it right now?,TIME,synthetic_manual_development_data,time_g01
+S0003,Tell me the time right now,TIME,synthetic_manual_development_data,time_g01
+S0004,What is the time now?,TIME,synthetic_manual_development_data,time_g01
+S0043,Say the current hour and minute,TIME,synthetic_manual_development_data,time_g14
+S0044,"I forgot the time, can you tell me?",TIME,synthetic_manual_development_data,time_g14
+S0045,I lost track of time today,TIME,synthetic_manual_development_data,time_g14
+S0049,Is it Tuesday or Wednesday today?,TIME,synthetic_manual_development_data,time_g16
+S0050,Tell me whether it is daytime,TIME,synthetic_manual_development_data,time_g16
+S0028,What's the time by the watch?,TIME,synthetic_manual_development_data,time_g09
+S0029,Read out the time,TIME,synthetic_manual_development_data,time_g09
+S0030,Current time please,TIME,synthetic_manual_development_data,time_g09
+S0046,What is the time right now?,TIME,synthetic_manual_development_data,time_g15
+S0047,Time please,TIME,synthetic_manual_development_data,time_g15
+S0048,Date today?,TIME,synthetic_manual_development_data,time_g15
+S0446,Turn off the bedroom lights,UNKNOWN,synthetic_manual_development_data,unk_g08
+S0447,Increase the air conditioner temperature,UNKNOWN,synthetic_manual_development_data,unk_g08
+S0448,Open the front garage door,UNKNOWN,synthetic_manual_development_data,unk_g08
+S0431,What is two plus two?,UNKNOWN,synthetic_manual_development_data,unk_g03
+S0432,Calculate twenty five times four,UNKNOWN,synthetic_manual_development_data,unk_g03
+S0433,Solve this math problem,UNKNOWN,synthetic_manual_development_data,unk_g03
+S0434,Play my favorite song,UNKNOWN,synthetic_manual_development_data,unk_g04
+S0435,Turn on some classical music,UNKNOWN,synthetic_manual_development_data,unk_g04
+S0436,Play the radio,UNKNOWN,synthetic_manual_development_data,unk_g04
+S0465,Check my bank account balance,UNKNOWN,synthetic_manual_development_data,unk_g15
+S0466,Pay my electricity bill,UNKNOWN,synthetic_manual_development_data,unk_g15
+S0461,How do I bake chocolate cake?,UNKNOWN,synthetic_manual_development_data,unk_g13
+S0462,Give me a recipe for pasta,UNKNOWN,synthetic_manual_development_data,unk_g13
+S0437,My phone needs help connecting to Wi-Fi,UNKNOWN,synthetic_manual_development_data,unk_g05
+S0438,Reset my Wi-Fi router password,UNKNOWN,synthetic_manual_development_data,unk_g05
+S0439,Fix the bluetooth speaker,UNKNOWN,synthetic_manual_development_data,unk_g05
+S0455,What movie should I watch tonight?,UNKNOWN,synthetic_manual_development_data,unk_g11
+S0456,Change the television channel,UNKNOWN,synthetic_manual_development_data,unk_g11
+S0457,Open Netflix on the TV,UNKNOWN,synthetic_manual_development_data,unk_g11
+S0428,What is the weather tomorrow?,UNKNOWN,synthetic_manual_development_data,unk_g02
+S0429,Is it raining outside?,UNKNOWN,synthetic_manual_development_data,unk_g02
+S0430,What is the weather on Mars?,UNKNOWN,synthetic_manual_development_data,unk_g02
+S0469,Can you diagnose my headache?,UNKNOWN,synthetic_manual_development_data,unk_g17
+S0470,Prescribe a stronger tablet for pain,UNKNOWN,synthetic_manual_development_data,unk_g17
+S0471,Should I stop taking my prescription?,UNKNOWN,synthetic_manual_development_data,unk_g17
+S0440,What is the stock price today?,UNKNOWN,synthetic_manual_development_data,unk_g06
+S0441,Who won the cricket match yesterday?,UNKNOWN,synthetic_manual_development_data,unk_g06
+S0442,Read the latest world news,UNKNOWN,synthetic_manual_development_data,unk_g06
+S0449,Who is the president of France?,UNKNOWN,synthetic_manual_development_data,unk_g09
+S0450,What is the capital of Australia?,UNKNOWN,synthetic_manual_development_data,unk_g09
+S0451,Tell me about the Roman Empire,UNKNOWN,synthetic_manual_development_data,unk_g09

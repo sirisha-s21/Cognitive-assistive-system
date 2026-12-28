@@ -1,0 +1,78 @@
+sample_id,text,intent,source,group_id
+S0265,Am I visiting a doctor this afternoon?,APPOINTMENT,synthetic_manual_development_data,app_g08
+S0266,Do I have to go to the hospital today?,APPOINTMENT,synthetic_manual_development_data,app_g08
+S0267,Kindly check my doctor timing,APPOINTMENT,synthetic_manual_development_data,app_g08
+S0274,Do I have a booking at the clinic?,APPOINTMENT,synthetic_manual_development_data,app_g11
+S0275,Remind me of my medical visit,APPOINTMENT,synthetic_manual_development_data,app_g11
+S0276,Is there a dentist or doctor appointment?,APPOINTMENT,synthetic_manual_development_data,app_g11
+S0259,Check my appointment reminders,APPOINTMENT,synthetic_manual_development_data,app_g06
+S0260,Any appointments pending for me?,APPOINTMENT,synthetic_manual_development_data,app_g06
+S0261,Read out my appointment details,APPOINTMENT,synthetic_manual_development_data,app_g06
+S0350,I fell down and cannot get up,EMERGENCY,synthetic_manual_development_data,emg_g06
+S0351,I have fallen over in the bathroom,EMERGENCY,synthetic_manual_development_data,emg_g06
+S0352,"Help, I fell on the floor",EMERGENCY,synthetic_manual_development_data,emg_g06
+S0338,Please call for emergency help,EMERGENCY,synthetic_manual_development_data,emg_g02
+S0339,I need emergency help,EMERGENCY,synthetic_manual_development_data,emg_g02
+S0340,Call emergency services immediately,EMERGENCY,synthetic_manual_development_data,emg_g02
+S0140,Where is my family?,FAMILY,synthetic_manual_development_data,fam_g14
+S0141,Where is my daughter staying?,FAMILY,synthetic_manual_development_data,fam_g14
+S0122,Who is my caregiver?,FAMILY,synthetic_manual_development_data,fam_g08
+S0123,Remind me who takes care of me,FAMILY,synthetic_manual_development_data,fam_g08
+S0124,Who visits me in the evening?,FAMILY,synthetic_manual_development_data,fam_g08
+S0101,Who is my daughter?,FAMILY,synthetic_manual_development_data,fam_g01
+S0102,Tell me about my daughter,FAMILY,synthetic_manual_development_data,fam_g01
+S0103,What is my daughter's name?,FAMILY,synthetic_manual_development_data,fam_g01
+S0386,I need assistance using this app,HELP,synthetic_manual_development_data,hlp_g03
+S0387,Help me use this application,HELP,synthetic_manual_development_data,hlp_g03
+S0388,Show me how to use this app,HELP,synthetic_manual_development_data,hlp_g03
+S0410,what are the comands,HELP,synthetic_manual_development_data,hlp_g11
+S0411,hw to use this ap,HELP,synthetic_manual_development_data,hlp_g11
+S0412,wat can u do,HELP,synthetic_manual_development_data,hlp_g11
+S0094,Where is my home?,LOCATION,synthetic_manual_development_data,loc_g15
+S0095,Tell me where I belong,LOCATION,synthetic_manual_development_data,loc_g15
+S0096,What is my saved address?,LOCATION,synthetic_manual_development_data,loc_g16
+S0097,Give me my home location,LOCATION,synthetic_manual_development_data,loc_g16
+S0091,I feel confused about where I am,LOCATION,synthetic_manual_development_data,loc_g14
+S0092,I forgot which house I am in,LOCATION,synthetic_manual_development_data,loc_g14
+S0093,Could you confirm I am at home?,LOCATION,synthetic_manual_development_data,loc_g14
+S0233,Meal reminder,MEAL,synthetic_manual_development_data,meal_g13
+S0234,Food schedule,MEAL,synthetic_manual_development_data,meal_g13
+S0235,When do I eat?,MEAL,synthetic_manual_development_data,meal_g13
+S0230,What food is planned for me?,MEAL,synthetic_manual_development_data,meal_g12
+S0231,Tell me my meal time,MEAL,synthetic_manual_development_data,meal_g12
+S0232,Do I have breakfast left today?,MEAL,synthetic_manual_development_data,meal_g12
+S0236,Are there upcoming meals on my list?,MEAL,synthetic_manual_development_data,meal_g14
+S0237,Show me my dinner time,MEAL,synthetic_manual_development_data,meal_g14
+S0150,When should I take my medicine?,MEDICATION,synthetic_manual_development_data,med_g01
+S0151,When is my next medicine?,MEDICATION,synthetic_manual_development_data,med_g01
+S0152,What time should I take my medicine?,MEDICATION,synthetic_manual_development_data,med_g01
+S0165,Did I forget my blood pressure pill?,MEDICATION,synthetic_manual_development_data,med_g06
+S0166,Any morning medication left?,MEDICATION,synthetic_manual_development_data,med_g06
+S0167,Is there an evening tablet today?,MEDICATION,synthetic_manual_development_data,med_g06
+S0191,When is my daily medicine due?,MEDICATION,synthetic_manual_development_data,med_g15
+S0192,Can you check my tablet reminder?,MEDICATION,synthetic_manual_development_data,med_g15
+S0302,Can you help me find my routine?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g05
+S0303,Which routine should I start?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g05
+S0304,Tell me my next routine,NEXT_ACTIVITY,synthetic_manual_development_data,act_g05
+S0331,What task comes up next?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g16
+S0332,Do I have anything left to finish today?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g16
+S0308,Guide me on what to do today,NEXT_ACTIVITY,synthetic_manual_development_data,act_g07
+S0309,Tell me what activity is due,NEXT_ACTIVITY,synthetic_manual_development_data,act_g07
+S0310,I forgot what I should be doing,NEXT_ACTIVITY,synthetic_manual_development_data,act_g07
+S0025,How late is it?,TIME,synthetic_manual_development_data,time_g08
+S0026,Is it getting late?,TIME,synthetic_manual_development_data,time_g08
+S0027,Is it late in the day?,TIME,synthetic_manual_development_data,time_g08
+S0022,Can you tell me today's day and date?,TIME,synthetic_manual_development_data,time_g07
+S0023,Give me the time and date,TIME,synthetic_manual_development_data,time_g07
+S0024,Time and date please,TIME,synthetic_manual_development_data,time_g07
+S0031,wat time is it,TIME,synthetic_manual_development_data,time_g10
+S0032,tel me the tym,TIME,synthetic_manual_development_data,time_g10
+S0033,wht tym is it now,TIME,synthetic_manual_development_data,time_g10
+S0452,Translate hello into Spanish,UNKNOWN,synthetic_manual_development_data,unk_g10
+S0453,Write an email to my bank,UNKNOWN,synthetic_manual_development_data,unk_g10
+S0454,Compose a poem about oceans,UNKNOWN,synthetic_manual_development_data,unk_g10
+S0467,Tell me my horoscope today,UNKNOWN,synthetic_manual_development_data,unk_g16
+S0468,What is the price of gold?,UNKNOWN,synthetic_manual_development_data,unk_g16
+S0443,Order a pizza for me,UNKNOWN,synthetic_manual_development_data,unk_g07
+S0444,Book a cab to the airport,UNKNOWN,synthetic_manual_development_data,unk_g07
+S0445,Buy groceries online,UNKNOWN,synthetic_manual_development_data,unk_g07

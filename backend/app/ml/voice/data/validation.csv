@@ -1,0 +1,77 @@
+sample_id,text,intent,source,group_id
+S0262,What time do I meet the neurologist?,APPOINTMENT,synthetic_manual_development_data,app_g07
+S0263,When is my memory clinic consultation?,APPOINTMENT,synthetic_manual_development_data,app_g07
+S0264,Do I have a specialist visit?,APPOINTMENT,synthetic_manual_development_data,app_g07
+S0286,Is my doctor meeting today?,APPOINTMENT,synthetic_manual_development_data,app_g16
+S0287,When should I attend my consultation?,APPOINTMENT,synthetic_manual_development_data,app_g16
+S0284,What is my upcoming health checkup?,APPOINTMENT,synthetic_manual_development_data,app_g15
+S0285,Show me my clinic timings,APPOINTMENT,synthetic_manual_development_data,app_g15
+S0374,Call for urgent help immediately,EMERGENCY,synthetic_manual_development_data,emg_g14
+S0375,Activate my emergency alarm,EMERGENCY,synthetic_manual_development_data,emg_g14
+S0371,"Someone please come quickly, I am hurt",EMERGENCY,synthetic_manual_development_data,emg_g13
+S0372,I am scared and need someone right now,EMERGENCY,synthetic_manual_development_data,emg_g13
+S0373,I feel very dizzy and might faint,EMERGENCY,synthetic_manual_development_data,emg_g13
+S0134,who is my dauter,FAMILY,synthetic_manual_development_data,fam_g12
+S0135,tell me abut my famly,FAMILY,synthetic_manual_development_data,fam_g12
+S0136,remnd me my loved ones,FAMILY,synthetic_manual_development_data,fam_g12
+S0113,Who is my sister?,FAMILY,synthetic_manual_development_data,fam_g05
+S0114,Remind me who my brother is,FAMILY,synthetic_manual_development_data,fam_g05
+S0115,Tell me about my sister,FAMILY,synthetic_manual_development_data,fam_g05
+S0145,My family details please,FAMILY,synthetic_manual_development_data,fam_g16
+S0146,Names of my close family,FAMILY,synthetic_manual_development_data,fam_g16
+S0147,Remind me who cares for me daily,FAMILY,synthetic_manual_development_data,fam_g16
+S0401,Can you explain how the emergency button works?,HELP,synthetic_manual_development_data,hlp_g08
+S0402,What happens if I press SOS?,HELP,synthetic_manual_development_data,hlp_g08
+S0403,Where is the emergency option located in the app?,HELP,synthetic_manual_development_data,hlp_g08
+S0415,Help guide,HELP,synthetic_manual_development_data,hlp_g13
+S0416,Supported actions,HELP,synthetic_manual_development_data,hlp_g13
+S0417,Options please,HELP,synthetic_manual_development_data,hlp_g13
+S0053,Where am I?,LOCATION,synthetic_manual_development_data,loc_g01
+S0054,Where am I right now?,LOCATION,synthetic_manual_development_data,loc_g01
+S0055,Can you tell me where I am?,LOCATION,synthetic_manual_development_data,loc_g01
+S0080,wht is my adress,LOCATION,synthetic_manual_development_data,loc_g10
+S0081,wher am i rite now,LOCATION,synthetic_manual_development_data,loc_g10
+S0082,tel me my hom locaton,LOCATION,synthetic_manual_development_data,loc_g10
+S0089,My address please,LOCATION,synthetic_manual_development_data,loc_g13
+S0090,Location please,LOCATION,synthetic_manual_development_data,loc_g13
+S0224,wen is brekfast,MEAL,synthetic_manual_development_data,meal_g10
+S0225,time for lunsh?,MEAL,synthetic_manual_development_data,meal_g10
+S0226,any dinnr reminder?,MEAL,synthetic_manual_development_data,meal_g10
+S0203,When is dinner?,MEAL,synthetic_manual_development_data,meal_g03
+S0204,What time is dinner today?,MEAL,synthetic_manual_development_data,meal_g03
+S0205,Is it time for supper?,MEAL,synthetic_manual_development_data,meal_g03
+S0238,Is it time to have something to eat?,MEAL,synthetic_manual_development_data,meal_g15
+S0239,Should I go to the dining table?,MEAL,synthetic_manual_development_data,meal_g15
+S0174,Remind me of my meds,MEDICATION,synthetic_manual_development_data,med_g09
+S0175,What meds do I have coming up?,MEDICATION,synthetic_manual_development_data,med_g09
+S0176,Medicine schedule please,MEDICATION,synthetic_manual_development_data,med_g09
+S0177,wen is my medecine,MEDICATION,synthetic_manual_development_data,med_g10
+S0178,do i have any pils today,MEDICATION,synthetic_manual_development_data,med_g10
+S0179,chek my medicaton timer,MEDICATION,synthetic_manual_development_data,med_g10
+S0183,Any tablets pending right now?,MEDICATION,synthetic_manual_development_data,med_g12
+S0184,Are there upcoming medication alerts?,MEDICATION,synthetic_manual_development_data,med_g12
+S0185,Tell me if I have a pill reminder,MEDICATION,synthetic_manual_development_data,med_g12
+S0317,wht shud i do next,NEXT_ACTIVITY,synthetic_manual_development_data,act_g10
+S0318,wat is my nxt activty,NEXT_ACTIVITY,synthetic_manual_development_data,act_g10
+S0319,chek my scedule,NEXT_ACTIVITY,synthetic_manual_development_data,act_g10
+S0329,What is the next item on my routine?,NEXT_ACTIVITY,synthetic_manual_development_data,act_g15
+S0330,Please read my next reminder,NEXT_ACTIVITY,synthetic_manual_development_data,act_g15
+S0333,My next activity please,NEXT_ACTIVITY,synthetic_manual_development_data,act_g17
+S0334,Kindly read out my schedule,NEXT_ACTIVITY,synthetic_manual_development_data,act_g17
+S0037,Has it passed noon?,TIME,synthetic_manual_development_data,time_g12
+S0038,Is it past five o clock?,TIME,synthetic_manual_development_data,time_g12
+S0039,Is it nearly nighttime?,TIME,synthetic_manual_development_data,time_g12
+S0011,What hour is it?,TIME,synthetic_manual_development_data,time_g04
+S0012,Which hour of the day is it?,TIME,synthetic_manual_development_data,time_g04
+S0013,What part of the day are we in?,TIME,synthetic_manual_development_data,time_g04
+S0008,Check the clock for me,TIME,synthetic_manual_development_data,time_g03
+S0009,What does the clock say?,TIME,synthetic_manual_development_data,time_g03
+S0010,Look at the clock please,TIME,synthetic_manual_development_data,time_g03
+S0425,Tell me a joke,UNKNOWN,synthetic_manual_development_data,unk_g01
+S0426,Can you say something funny?,UNKNOWN,synthetic_manual_development_data,unk_g01
+S0427,Share a funny story,UNKNOWN,synthetic_manual_development_data,unk_g01
+S0458,asdfgh jkl qwerty,UNKNOWN,synthetic_manual_development_data,unk_g12
+S0459,blah blah test microphone,UNKNOWN,synthetic_manual_development_data,unk_g12
+S0460,banana purple flying car,UNKNOWN,synthetic_manual_development_data,unk_g12
+S0463,Send a text message to my neighbor,UNKNOWN,synthetic_manual_development_data,unk_g14
+S0464,Search Google for train tickets,UNKNOWN,synthetic_manual_development_data,unk_g14

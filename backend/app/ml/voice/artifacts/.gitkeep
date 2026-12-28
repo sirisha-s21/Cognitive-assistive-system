@@ -1,0 +1,3 @@
+# Placeholder to keep artifacts directory in version control.
+# Trained model binaries (*.joblib) are gitignored and generated via:
+#   python -m backend.app.ml.voice.train

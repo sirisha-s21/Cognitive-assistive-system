@@ -1,0 +1,158 @@
+{
+  "algorithm": "linear_svm",
+  "artifact_filename": "voice_intent_model.joblib",
+  "artifact_sha256": "5a3dd9ba0d28049f403e59997462840aa11d6e1f753e31b529698104286c1bb7",
+  "artifact_size_bytes": 2112873,
+  "candidate_summary": {
+    "linear_svm": {
+      "confidence_threshold": 0.3,
+      "hyperparameters": {
+        "C": 0.5,
+        "calibration": "sigmoid_cv5",
+        "class_weight": "balanced"
+      },
+      "train_time_seconds": 0.2274,
+      "val_metrics_raw": {
+        "accuracy": 0.8158,
+        "balanced_accuracy": 0.8173,
+        "emergency_recall": 1.0,
+        "macro_f1": 0.8116,
+        "selection_score": 0.8121,
+        "unknown_recall": 0.625
+      },
+      "val_metrics_thresholded": {
+        "accuracy": 0.8421,
+        "balanced_accuracy": 0.8423,
+        "emergency_recall": 1.0,
+        "macro_f1": 0.8363,
+        "selection_score": 0.8869,
+        "unknown_recall": 0.875
+      }
+    },
+    "logistic_regression": {
+      "confidence_threshold": 0.25,
+      "hyperparameters": {
+        "C": 5.0,
+        "class_weight": "balanced",
+        "max_iter": 2000
+      },
+      "train_time_seconds": 0.2946,
+      "val_metrics_raw": {
+        "accuracy": 0.8158,
+        "balanced_accuracy": 0.8159,
+        "emergency_recall": 1.0,
+        "macro_f1": 0.8072,
+        "selection_score": 0.8098,
+        "unknown_recall": 0.625
+      },
+      "val_metrics_thresholded": {
+        "accuracy": 0.8026,
+        "balanced_accuracy": 0.8012,
+        "emergency_recall": 1.0,
+        "macro_f1": 0.8015,
+        "selection_score": 0.8695,
+        "unknown_recall": 0.875
+      }
+    },
+    "multinomial_nb": {
+      "confidence_threshold": 0.8,
+      "hyperparameters": {
+        "alpha": 0.1
+      },
+      "train_time_seconds": 0.0738,
+      "val_metrics_raw": {
+        "accuracy": 0.7105,
+        "balanced_accuracy": 0.7206,
+        "emergency_recall": 1.0,
+        "macro_f1": 0.6989,
+        "selection_score": 0.6619,
+        "unknown_recall": 0.25
+      },
+      "val_metrics_thresholded": {
+        "accuracy": 0.6842,
+        "balanced_accuracy": 0.6867,
+        "emergency_recall": 0.8,
+        "macro_f1": 0.7177,
+        "selection_score": 0.8088,
+        "unknown_recall": 1.0
+      }
+    }
+  },
+  "classes": [
+    "APPOINTMENT",
+    "EMERGENCY",
+    "FAMILY",
+    "HELP",
+    "LOCATION",
+    "MEAL",
+    "MEDICATION",
+    "NEXT_ACTIVITY",
+    "TIME",
+    "UNKNOWN"
+  ],
+  "confidence_threshold": 0.3,
+  "dataset_name": "cognitive_assist_voice_intents",
+  "dataset_provenance": "synthetic_manual_development_data",
+  "dataset_sha256": "ddf7332db71e6875dcb310e865760f929f41330dd4d142bfaaee2f81038f8c30",
+  "dataset_version": "1.0.0",
+  "feature_config": {
+    "char_tfidf": {
+      "analyzer": "char_wb",
+      "min_df": 1,
+      "ngram_range": [
+        3,
+        5
+      ],
+      "sublinear_tf": true
+    },
+    "word_tfidf": {
+      "analyzer": "word",
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true
+    }
+  },
+  "hyperparameters": {
+    "C": 0.5,
+    "calibration": "sigmoid_cv5",
+    "class_weight": "balanced"
+  },
+  "joblib_version": "1.4.2",
+  "min_margin": 0.0,
+  "model_schema_version": "1.0",
+  "model_version": "voice-v1-linear_svm",
+  "numpy_version": "2.1.3",
+  "python_version": "3.13.5",
+  "random_seed": 42,
+  "scipy_version": "1.15.3",
+  "selected_model": "linear_svm",
+  "selection_criterion": "0.50 * macro_f1 + 0.25 * emergency_recall + 0.25 * unknown_recall (validation split only)",
+  "sklearn_version": "1.6.1",
+  "split_counts": {
+    "test": 77,
+    "total": 471,
+    "train": 318,
+    "validation": 76
+  },
+  "train_time_seconds": 0.2274,
+  "trained_at_utc": "2026-12-28T13:36:39.558980+00:00",
+  "validation_metrics_raw": {
+    "accuracy": 0.8158,
+    "balanced_accuracy": 0.8173,
+    "emergency_recall": 1.0,
+    "macro_f1": 0.8116,
+    "selection_score": 0.8121,
+    "unknown_recall": 0.625
+  },
+  "validation_metrics_thresholded": {
+    "accuracy": 0.8421,
+    "balanced_accuracy": 0.8423,
+    "emergency_recall": 1.0,
+    "macro_f1": 0.8363,
+    "selection_score": 0.8869,
+    "unknown_recall": 0.875
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "dataset_name": "cognitive_assist_voice_intents",
+  "dataset_version": "1.0.0",
+  "dataset_sha256": "ddf7332db71e6875dcb310e865760f929f41330dd4d142bfaaee2f81038f8c30",
+  "provenance": "synthetic_manual_development_data",
+  "seed": 42,
+  "split_strategy": "stratified_by_group_id_within_intent",
+  "counts": {
+    "total": 471,
+    "train": 318,
+    "validation": 76,
+    "test": 77
+  },
+  "class_distribution": {
+    "all": {
+      "TIME": 52,
+      "LOCATION": 48,
+      "FAMILY": 49,
+      "MEDICATION": 47,
+      "MEAL": 47,
+      "APPOINTMENT": 46,
+      "NEXT_ACTIVITY": 45,
+      "EMERGENCY": 45,
+      "HELP": 45,
+      "UNKNOWN": 47
+    },
+    "train": {
+      "TIME": 34,
+      "LOCATION": 33,
+      "FAMILY": 32,
+      "MEDICATION": 30,
+      "MEAL": 31,
+      "APPOINTMENT": 30,
+      "NEXT_ACTIVITY": 30,
+      "EMERGENCY": 34,
+      "HELP": 33,
+      "UNKNOWN": 31
+    },
+    "validation": {
+      "TIME": 9,
+      "LOCATION": 8,
+      "FAMILY": 9,
+      "MEDICATION": 9,
+      "MEAL": 8,
+      "APPOINTMENT": 7,
+      "NEXT_ACTIVITY": 7,
+      "EMERGENCY": 5,
+      "HELP": 6,
+      "UNKNOWN": 8
+    },
+    "test": {
+      "TIME": 9,
+      "LOCATION": 7,
+      "FAMILY": 8,
+      "MEDICATION": 8,
+      "MEAL": 8,
+      "APPOINTMENT": 9,
+      "NEXT_ACTIVITY": 8,
+      "EMERGENCY": 6,
+      "HELP": 6,
+      "UNKNOWN": 8
+    }
+  },
+  "validation_report": {
+    "valid": true,
+    "total_samples": 471,
+    "class_distribution": {
+      "TIME": 52,
+      "LOCATION": 48,
+      "FAMILY": 49,
+      "MEDICATION": 47,
+      "MEAL": 47,
+      "APPOINTMENT": 46,
+      "NEXT_ACTIVITY": 45,
+      "EMERGENCY": 45,
+      "HELP": 45,
+      "UNKNOWN": 47
+    },
+    "normalized_duplicate_groups": 0,
+    "contradictory_label_groups": 0,
+    "errors": [],
+    "warnings": []
+  },
+  "leakage_report": {
+    "has_hard_leakage": false,
+    "normalized_overlap_train_val": 0,
+    "normalized_overlap_train_test": 0,
+    "normalized_overlap_val_test": 0,
+    "group_overlap_train_val": 0,
+    "group_overlap_train_test": 0,
+    "group_overlap_val_test": 0,
+    "near_duplicates_train_test": []
+  }
+}
